@@ -8,11 +8,11 @@ num2 = st.number_input("Enter second number", value=0.0)
 operation = st.selectbox("Choose operation", ["Add", "Subtract", "Multiply", "Divide"])
 # Calculate
 if st.button("Calculate"):
-if operation == "Add":
-result = num1 + num2
-elif operation == "Subtract":
-result = num1 - num2
-elif operation == "Multiply":
-result = num1 * num2
-elif operation == "Divide":
-result = num1 / num2 if num2 !=
+  if operation == "Add":
+  result = num1 + num2
+  elif operation == "Subtract":
+  result = num1 - num2
+  elif operation == "Multiply":
+  result = num1 * num2
+  elif operation == "Divide":
+  result = num1 / num2 if num2 !=
